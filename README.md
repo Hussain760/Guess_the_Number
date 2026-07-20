@@ -50,7 +50,7 @@ cd Guess-the-Number
 ### Run the Game
 
 ```bash
-python main.py
+python index.py
 ```
 
 ---
